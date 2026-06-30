@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+<!-- <h1 id="main-title" style="display: flex; justify-content: center;">Hello, please click the button</h1>
+<p id="main_pharagraph" style="display: flex; justify-content: center; font-size: 100px;">Joch morrrr</p>
+<div class="btn" style="display: flex; justify-content: center;">
+<button id="btn" style="display: flex; justify-content: center; border-radius: 10px; font-size: medium; padding: 20px; background-color: blue; color: aliceblue;">click</button> -->
+<div class="section-title">kimhokkkkkkkkk</div>
+<div class="wraper">
+    <div class="grandparent">
+        <div class="parent">
+            <p class="child">Hello</p>
+        </div>
+    </div>
+</div>
+<style>
+    div,p{
+       padding: 10px;
+        margin: 5px;
+        border: 1px solid black;
+
+    }
+    .section-title{
+        font-weight: bold;
+        margin-top: 30px;
+        color: blue;
+        font-size: 18px;
+    }
+
+</style>
+<!-- </div> -->
+
+
+
+ <script src="jquery-4.0.0.min.js"></script>
+ <script>
+    $(document).ready(function(){
+        // $('#main-title').css('color','pink').css('font-size','100px');
+        // $('#main_pharagraph').css('color','blue');
+        // $('#btn').click(function(){
+        //     $('#main_pharagraph').text('Kduy mea hg').css('font-size','100px');
+
+        // })
+        $('.child').parentsUntil('.grandparent').css('background-color', 'red')
+    });
+    
+ </script>
+    
+</body>
+</html>

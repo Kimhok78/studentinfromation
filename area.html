@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 style="display: flex; justify-content: center">
+      Calculate Area of Triengle
+    </h1>
+    <div style="display: flex; justify-content: center; font-size: large">
+      <input type="number" placeholder="enter width" id="width" />
+      <br />
+      <input type="number" placeholder="enter height" id="height" />
+    </div>
+    <h1 id="display" style="display: flex; justify-content: center"></h1>
+    <div style="display: flex; justify-content: center">
+      <button id="clear">clear</button>
+      <button id="calculate">Calculate</button>
+    </div>
+
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        $("#calculate").click(function () {
+          var width = parseFloat($("#width").val());
+          var height = parseFloat($("#height").val());
+
+          var area = 0.5 * width * height;
+          $("#display").text("this is result "+ area);
+        });
+        $("#clear").click(function () {
+            $('#height').val("");
+            $('#width').val("");
+            $('#display').text("");
+        });
+      });
+    </script>
+  </body>
+</html>
